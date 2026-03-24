@@ -1,0 +1,8 @@
+{
+  "graphs": {
+    "my_chatbot": "./basic_chat_bot.py:app"
+  },
+  "dependencies": [
+    "./basic_chat_bot.py"
+  ]
+}
